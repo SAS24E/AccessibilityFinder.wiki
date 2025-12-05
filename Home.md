@@ -11,4 +11,4 @@ This documentation provides an overview of the project’s purpose, technical st
 - [Database & API](Database-and-API)
 - [Accessibility Goals](Accessibility-Goals)
 - [Roadmap](Roadmap)
-- [Contributing](Contributing)
+
